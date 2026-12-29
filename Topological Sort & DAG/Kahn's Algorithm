@@ -1,5 +1,5 @@
 # Kahn's Algorithm: Topological Sort Using BFS...
-
+.
 ## 1. What is Topological Sorting?
 
 Topological sorting is an ordering of the vertices of a **directed graph** such that:
